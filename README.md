@@ -2,7 +2,7 @@
 
 Port komunitas edisi Java ME untuk Android dengan tampilan layar penuh, kontrol sentuh, dan menu cheat.
 
-**[Unduh CarsRacing-v1.0.2.apk](CarsRacing-v1.0.2.apk)** · Android 5.0 ke atas
+**[Unduh CarsRacing-v1.0.2.apk](../../releases)** · Android 5.0 ke atas
 
 Cars Racing (Disney/Pixar Cars: Hotshot Racing, Gameloft) — game balapan Java ME yang diport native ke Android. Bytecode asli game dijalankan di atas runtime J2ME kustom, bukan emulator dan bukan remake.
 
